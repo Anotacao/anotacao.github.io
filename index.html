@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>ANOTAÇÃO DE ENFERMAGEM</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMzIiIGhlaWdodD0iMzIiIHZpZXdCb3g9IjAgMCAzMiAzMiIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KICA8IS0tIFNvbWJyYSBkZSBsYSBub3RhIC0tPgogIDxyZWN0IHg9IjQuNSIgeT0iNS41IiB3aWR0aD0iMjAiIGhlaWdodD0iMjQiIHJ4PSIyIiBmaWxsPSIjMDAwMDAwIiBvcGFjaXR5PSIwLjEiLz4KICA8IS0tIFBhcGVsIHByaW5jaXBhbCAtLT4KICA8cmVjdCB4PSI0IiB5PSI1IiB3aWR0aD0iMjAiIGhlaWdodD0iMjQiIHJ4PSIyIiBmaWxsPSIjRkVGRUZFIiBzdHJva2U9IiNCMEIwQjAiIHN0cm9rZS13aWR0aD0iMS41Ii8+CiAgPCEtLSBFc3F1aW5hIGRvYmxhZGEgLS0+CiAgPHBhdGggZD0iTTIwIDUgTCAyMCA5IEwgMjQgOSBaIiBmaWxsPSIjRjBGMEYwIiBzdHJva2U9IiNCMEIwQjAiIHN0cm9rZS13aWR0aD0iMSIvPgogIDxwYXRoIGQ9Ik0yMCA1IEwgMjAgOSBMIDI0IDkiIGZpbGw9Im5vbmUiIHN0cm9rZT0iI0EwQTBBMCIgc3Ryb2tlLXdpZHRoPSIxIi8+CiAgPCEtLSBMw61uZWFzIGRlIHRleHRvIC0tPgogIDxsaW5lIHgxPSI3IiB5MT0iMTIiIHgyPSIxOCIgeTI9IjEyIiBzdHJva2U9IiM0QTkwRTIiIHN0cm9rZS13aWR0aD0iMS41IiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8bGluZSB4MT0iNyIgeTE9IjE1IiB4Mj0iMjAiIHkyPSIxNSIgc3Ryb2tlPSIjN0I4Nzk0IiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgogIDxsaW5lIHgxPSI3IiB5MT0iMTgiIHgyPSIxNyIgeTI9IjE4IiBzdHJva2U9IiM3Qjg3OTQiIHN0cm9rZS13aWR0aD0iMSIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+CiAgPGxpbmUgeDE9IjciIHkxPSIyMSIgeDI9IjE5IiB5Mj0iMjEiIHN0cm9rZT0iIzdCODc5NCIgc3Ryb2tlLXdpZHRoPSIxIiBzdHJva2UtbGluZWNhcD0icm91bmQiLz4KICA8bGluZSB4MT0iNyIgeTE9IjI0IiB4Mj0iMTUiIHkyPSIyNCIgc3Ryb2tlPSIjN0I4Nzk0IiBzdHJva2Utd2lkdGg9IjEiIHN0cm9rZS1saW5lY2FwPSJyb3VuZCIvPgo8L3N2Zz4K">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="top-bar">EMERGÊNCIA ADULTO - HMV</div>
+  <div class="layout">
+    <aside class="sidebar">
+      <div>
+        <h2>Seções</h2>
+        <div class="buttons">
+          <button onclick="activate(this,'dados')" class="active">📄 Dados</button>
+          <button onclick="activate(this,'neurologico')">🧠 Neurológico</button>
+          <button onclick="activate(this,'ventilacao')">👃 Ventilação</button>
+          <button onclick="activate(this,'dieta')">🍽️ Dieta</button>
+          <button onclick="activate(this,'acessos')">🩸 Acessos</button>
+          <button onclick="activate(this,'eliminacoes')">🧻 Eliminações</button>
+          <button onclick="activate(this,'deambulacao')">🚶 Deambulação</button>
+          <button onclick="activate(this,'cuidados')">🩹 Cuidados</button>
+        </div>
+      </div>
+      <button class="copy-button">📋 Copiar Evolução</button>
+    </aside>
+    <main class="main-content">
+      <div class="patient-name-bar">
+  <input type="text" id="nomePaciente" placeholder="Nome do paciente"/>
+</div>
+      <div id="section-output" class="section-output"></div>
+      <div id="note-output" class="note-output">
+        <p>O conteúdo da evolução será gerado aqui...</p>
+      </div>
+    </main>
+  </div>
+  <div class="footer">ANOTAÇÃO DE ENFERMAGEM - EMERGÊNCIA ADULTO</div>
+<!-- Scripts del sistema -->
+<script src="data.js"></script>
+<script src="visual.js"></script>
+<script src="salas.js"></script>
+<script src="dados.js"></script>
+
+<!-- Scripts de secciones -->
+<script src="neurologico.js"></script>
+<script src="ventilacao.js"></script>
+<script src="dieta.js"></script>
+<script src="acesso.js"></script>
+<script src="eliminacoes.js"></script>
+<script src="deambulacao.js"></script>
+<script src="cuidados.js"></script>
+
+<!-- Scripts de control -->
+<script src="gerador.js"></script>
+<script src="navigation.js"></script>
+<script src="scripts.js"></script>
+       
+  
+</body>
+</html>
